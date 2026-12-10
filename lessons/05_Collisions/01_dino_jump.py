@@ -77,6 +77,7 @@ class Obstacle(pygame.sprite.Sprite):
         self.image = self.explosion
         self.image = pygame.transform.scale(self.image, (OBSTACLE_WIDTH, OBSTACLE_HEIGHT))
         self.rect = self.image.get_rect(center=self.rect.center)
+        keys = pygame.key.get_pressed()
         pygame.quit()
         prompt_font = pygame.font.SysFont(None, 36)
         prompt_text = prompt_font.render("Try Again? Press Y for Yes or N for No", True, (0, 0, 0))

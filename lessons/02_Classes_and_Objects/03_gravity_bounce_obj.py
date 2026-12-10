@@ -47,7 +47,7 @@ class GameSettings:
 
     gravity: float = 200
     v_0_y: float = 75  # Initial y velocity
-    v_0_x: float = 0 # Initial x velocity
+    v_0_x: float = 75 # Initial x velocity
 
     jump_v_y: float = 500
 
